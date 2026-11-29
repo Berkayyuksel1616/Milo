@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: evren-cloud-mcp
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: EVREN_LLM_API_KEY
+        sync: false
+      - key: MCP_ACCESS_TOKEN
+        sync: false
