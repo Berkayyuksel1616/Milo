@@ -3,7 +3,7 @@ services:
     name: evren-cloud-mcp
     runtime: node
     plan: free
-    buildCommand: npm ci
+    buildCommand: npm install
     startCommand: npm start
     healthCheckPath: /healthz
     envVars:
